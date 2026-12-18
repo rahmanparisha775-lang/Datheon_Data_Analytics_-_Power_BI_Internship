@@ -1,4 +1,4 @@
-# Datheon_Data_Analytics_-_Power_BI_Internship
+
 # Datheon Data Analytics & Power BI Internship
 
 This repository contains my data analytics projects completed as part of the **Datheon Data Analytics & Power BI Internship**.
